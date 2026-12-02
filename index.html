@@ -16,7 +16,6 @@ nav{display:flex;gap:4px;margin-left:auto}nav a{padding:8px 12px;text-decoration
 .bm{display:none;background:none;border:1px solid var(--navy);color:var(--navy);border-radius:9999px;padding:8px 18px;font-weight:600;cursor:pointer}
 .btn{display:inline-block;background:var(--navy);color:var(--paper);border:1px solid var(--navy);border-radius:9999px;padding:12px 24px;font-weight:600;font-size:15px;cursor:pointer;text-decoration:none;text-align:center;transition:background .15s,color .15s}
 .btn:hover{background:var(--gold);border-color:var(--gold);color:var(--navy)}.btn.o{background:transparent;color:var(--navy)}.btn.o:hover{background:var(--navy);border-color:var(--navy);color:var(--paper)}.btn:disabled{opacity:.45;cursor:not-allowed}
-.btn.cart{background:transparent;color:var(--navy);padding:9px 18px}.btn.cart:hover{background:var(--mist);border-color:var(--navy);color:var(--navy)}.cart b{background:var(--gold);color:var(--navy);border-radius:9999px;padding:1px 8px;margin-left:6px;font-size:12px}
 .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center;max-width:1280px;margin:0 auto;padding:72px 24px 40px}
 .hl h1{font-size:clamp(44px,6vw,84px)}.hl p{font-size:19px;color:var(--mut);max-width:30em;margin:22px 0 0}.acc{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 .fh{margin:0}.fh img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:28px 28px 28px 140px}
@@ -41,10 +40,6 @@ input,select{width:100%;margin-top:6px;padding:12px 14px;border:0;border-bottom:
 .rv p{margin:0 0 14px;font:italic 500 21px/1.5 var(--head)}.rv blockquote.big p{font-size:clamp(24px,3vw,31px)}.rv cite{font-size:13px;font-weight:600;font-style:normal;color:var(--mut)}.st{color:var(--gold);letter-spacing:2px;margin-right:10px}
 .ct{display:grid;grid-template-columns:1.6fr 1fr;gap:64px;align-items:start}.ct dl{margin:0}.ct dl>div{padding:16px 0;border-top:1px solid var(--line)}.ct .acc{flex-direction:column;margin:0}
 footer{background:var(--navy);color:rgba(250,247,242,.8);padding:56px max(24px,calc((100% - 1232px)/2)) 104px;font-size:14px;line-height:1.9}
-#ov{position:fixed;inset:0;background:rgba(15,41,74,.45);opacity:0;pointer-events:none;transition:opacity .2s;z-index:30}#ov.on{opacity:1;pointer-events:auto}
-#cp{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:var(--paper);box-shadow:-12px 0 40px rgba(15,41,74,.15);z-index:40;padding:24px;overflow-y:auto;transform:translateX(105%);visibility:hidden;transition:transform .25s,visibility 0s .25s}#cp.on{transform:none;visibility:visible;transition:transform .25s}
-.li{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:14px 0;border-bottom:1px solid var(--line)}.qt{display:flex;gap:6px;align-items:center}.qt button{width:36px;height:36px;border:0;border-radius:9999px;background:var(--mist);color:var(--navy);cursor:pointer;font-size:18px}
-.lk{background:none;border:0;color:var(--ochre);text-decoration:underline;cursor:pointer;padding:0;font-size:13px;justify-self:start}.tot{font:600 28px var(--head);margin:16px 0}
 #fab{position:fixed;right:18px;bottom:18px;z-index:25;display:inline-flex;align-items:center;gap:8px;padding:12px 20px;box-shadow:0 6px 20px rgba(15,41,74,.25)}#fab svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 #chat{position:fixed;right:18px;bottom:76px;z-index:25;width:min(420px,calc(100vw - 36px));height:min(620px,calc(100dvh - 100px));background:var(--paper);box-shadow:0 16px 48px rgba(15,41,74,.28);border-radius:22px;display:flex;flex-direction:column;overflow:hidden;padding:0}
 .ch{background:var(--navy);color:var(--paper);padding:12px 16px;display:flex;align-items:center;gap:8px}.ch strong{flex:1;font:600 17px var(--head)}.ch button{background:none;border:0;color:var(--paper);border-radius:9999px;padding:6px 10px;cursor:pointer}
@@ -64,13 +59,13 @@ footer{color:rgba(253,253,251,.82)}
 @media(max-width:860px){.hero{gap:32px}.gal{grid-template-columns:1fr 1fr;grid-auto-rows:auto}.gal img{height:auto;aspect-ratio:4/3;flex:none}.gal figure:first-child,.gal figure:nth-child(4){grid-column:span 2;grid-row:auto}.two,.ct{gap:40px}}
 @media(max-width:479px){
 .top{gap:4px;padding:8px 8px}.brand{flex:1 1 auto;min-width:0;font-size:clamp(12.5px,3.9vw,15px);overflow:visible;text-overflow:clip;white-space:nowrap}
-.bm,.btn.cart{min-height:40px;padding:6px 8px;font-size:12.5px}.cart b{margin-left:4px;padding:1px 6px;font-size:11px}
+.bm{min-height:40px;padding:6px 8px;font-size:12.5px}
 .hl h1{font-size:clamp(2rem,8vw,3rem);line-height:1.1}.hl p{font-size:16px;margin-top:14px}.acc{margin-top:20px}.hero{padding-top:20px}
 #fab{width:48px;height:48px;min-height:48px;padding:0;gap:0;justify-content:center;font-size:0;right:12px;bottom:12px}#fab svg{width:22px;height:22px}
 footer{padding-bottom:80px}body{padding-bottom:80px}}
 @media(max-width:389px){.brand{white-space:normal;line-height:1.1;font-size:15px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media(max-width:767px){.top{flex-wrap:wrap;gap:8px;padding:10px 16px}.brand{flex:1 1 0;min-width:0;font-size:18px}.bm{display:inline-block;min-height:44px}.btn.cart{min-height:44px}
+@media(max-width:767px){.top{flex-wrap:wrap;gap:8px;padding:10px 16px}.brand{flex:1 1 0;min-width:0;font-size:18px}.bm{display:inline-block;min-height:44px}
 nav{display:none;width:100%;flex-direction:column;margin:0;order:9;gap:0}nav.on{display:flex}nav a{padding:15px 4px;font-size:17px;border-bottom:1px solid var(--line)}
 .hero{grid-template-columns:1fr;padding:32px 16px 24px}.hl h1{font-size:clamp(40px,12vw,56px)}.fh img{border-radius:20px 20px 20px 80px}.acc .btn{flex:1 1 100%;min-height:50px}
 .hd{grid-template-columns:1fr;gap:14px;width:calc(100% - 32px)}section{padding:56px 16px}#catalogo{margin-left:auto}.two,.ct{grid-template-columns:1fr}.gal{grid-template-columns:1fr}.gal figure:first-child,.gal figure:nth-child(4){grid-column:auto}.gal img{aspect-ratio:4/3}
@@ -141,7 +136,7 @@ footer{padding:40px 16px 104px}#chat{right:10px;left:10px;width:auto;bottom:72px
     <details><summary>¿Dónde están ubicados?</summary><p>En Av. San Jerónimo y Cruz Verde, Lomas Quebradas, La Magdalena Contreras, CDMX. En Contacto está el botón «Cómo llegar».</p></details>
     <details><summary>Mi mascota tiene una urgencia, ¿qué hago?</summary><p>Llama de inmediato al 55 5681 3664 o acude a la clínica. No esperes si hay convulsiones, sangrado, dificultad para respirar, envenenamiento o un golpe fuerte.</p></details>
     <details><summary>¿El asistente virtual puede diagnosticar a mi mascota?</summary><p>No. Solo da orientación general y no sustituye una consulta veterinaria. Ante cualquier síntoma, agenda una cita.</p></details>
-    <details><summary>¿Dónde se guardan mis datos y los de mis mascotas?</summary><p>Solo en tu propio navegador, en el apartado Mi cuenta. No se envían a la clínica ni a ningún servidor.</p></details>
+    <details><summary>¿Dónde se guardan mis datos y los de mis mascotas?</summary><p>Se guardan en tu propio navegador, en el apartado Mi cuenta, y no se envían a la clínica. Solo si activas la opción de compartir en los ajustes del asistente, el nombre y la especie de tus mascotas se envían al proveedor de IA.</p></details>
   </div>
 </section>
 
@@ -196,7 +191,7 @@ const ITEMS=[
 {id:12,t:"p",e:"🍖",n:"Premios naturales",d:"Snacks para entrenamiento, 150 g.",p:75}];
 q("#mapa").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("Clínica Veterinaria Real, "+CLI.dir);
 
-/* menú, catálogo y carrito */
+/* menú y catálogo */
 q("#bm").onclick=()=>{const o=q("#nav").classList.toggle("on");q("#bm").setAttribute("aria-expanded",o)};
 document.querySelectorAll("#nav a").forEach(a=>a.onclick=()=>{q("#nav").classList.remove("on");q("#bm").setAttribute("aria-expanded",false)});
 let tab="s",P=ld("vr_p",{nombre:"",contacto:"",mascotas:[]});
