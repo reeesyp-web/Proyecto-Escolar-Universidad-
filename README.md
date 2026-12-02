@@ -12,7 +12,7 @@ Todo vive en un único archivo, `index.html`, sin dependencias ni proceso de com
 - **Carrito:** cantidades editables, total, selector de día y hora para servicios y folio de solicitud. Es solo una solicitud: la clínica la confirma por teléfono y no se cobra nada en la página.
 - **Mi cuenta:** datos del tutor, registro de mascotas (nombre y especie) y las últimas solicitudes.
 - **Opiniones de clientes** como citas editoriales, con enlace a las reseñas de Google.
-- **Asistente virtual** en un botón flotante, con respuestas rápidas sugeridas.
+- **Asistente virtual** en un botón flotante, con respuestas rápidas sugeridas. Funciona con proveedores compatibles con el formato de OpenAI (DeepSeek, Google Gemini, OpenRouter u otro) y tiene un "modo sin IA".
 - **Adaptable a celular:** una sola columna en pantallas menores a 768px, menú compacto y ajustes extra para pantallas menores a 480px.
 - **Accesible:** etiquetas ARIA, foco visible y botones grandes para tocar con el pulgar.
 
@@ -26,50 +26,12 @@ Todo vive en un único archivo, `index.html`, sin dependencias ni proceso de com
 | Títulos | [Fraunces](https://fonts.google.com/specimen/Fraunces) |
 | Texto y botones | [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) |
 
-Las fuentes se cargan desde Google Fonts, así que hace falta conexión a internet para verlas.
+## Datos
 
-## Cómo usarlo
-
-**En tu computadora:** descarga el repositorio y abre `index.html` en el navegador.
-
-**En GitHub Pages:**
-
-1. Sube `index.html` a la raíz del repositorio.
-2. Ve a **Settings → Pages**.
-3. En **Source**, elige la rama `main` y la carpeta `/ (root)`.
-4. Guarda y espera un par de minutos a que aparezca el enlace público.
-
-## Personalización
-
-Todo está en `index.html`:
-
-- **Servicios y productos:** edita la lista `ITEMS` al inicio del `<script>` (nombre, descripción y precio).
-- **Teléfono y dirección:** edita el objeto `CLI`, y los textos de las secciones *Contacto* y el pie de página.
-- **Colores:** cambia las variables al inicio del CSS (`--navy`, `--gold`, `--paper`, `--mist`).
-
-## Asistente virtual
-
-El asistente funciona con cualquier proveedor compatible con el formato de OpenAI: DeepSeek, Google Gemini, OpenRouter u otro. Se configura desde el ícono ⚙️ dentro del chat (proveedor, URL base, modelo, API key y temperatura). Si no hay clave configurada, entra en "modo sin IA".
-
-> ⚠️ **Seguridad: no publiques tu API key.**
-> En una página pública, cualquier clave escrita en el código puede ser vista y usada por otras personas. Antes de subir el proyecto a GitHub:
->
-> 1. Revisa que `index.html` no tenga ninguna clave escrita en el código (busca `k:` dentro de la configuración `C`).
-> 2. Si alguna vez subiste una clave, **revócala y crea una nueva** en tu proveedor. Borrarla del archivo no basta, porque queda en el historial de Git.
-> 3. Pon un límite de gasto bajo en tu proveedor.
->
-> Para un sitio público lo ideal es que cada persona use su propia clave desde ⚙️, o usar un servidor intermedio que guarde la clave.
-
-## Datos y privacidad
-
-La página no tiene servidor. Los datos de la cuenta, las mascotas, el carrito, las solicitudes, el historial del chat y los ajustes de la IA se guardan únicamente en el navegador de cada persona (`localStorage`). Solo se comparten con la IA, si está activada, cuando la persona lo permite.
+La página no tiene servidor. Los datos de la cuenta, las mascotas, el carrito, las solicitudes, el historial del chat y los ajustes del asistente se guardan únicamente en el navegador de cada persona (`localStorage`).
 
 ## Contacto de la clínica
 
 - **Dirección:** Av. San Jerónimo y Cruz Verde, Lomas Quebradas, La Magdalena Contreras, 10200 Ciudad de México
 - **Teléfono:** 55 5681 3664
 - **Horario:** hasta las 8 p.m.
-
-## Licencia
-
-Por definir. Agrega un archivo `LICENSE` si quieres permitir que otras personas reutilicen el código.
